@@ -1,0 +1,41 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"1.11294",
+   "Default View_TopLeft":"-189,-476",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.7.1 2023-07-26 3bc4126617 VDI=43 GEI=38 GUI=JA:21.0
+#  -string -flagsOSRD
+preplace port port-id_sys_clock -pg 1 -lvl 0 -x -80 -y -280 -defaultsOSRD
+preplace port port-id_reset -pg 1 -lvl 0 -x -80 -y -310 -defaultsOSRD
+preplace port port-id_vga_hs -pg 1 -lvl 4 -x 930 -y 90 -defaultsOSRD
+preplace port port-id_vga_vs -pg 1 -lvl 4 -x 930 -y -130 -defaultsOSRD
+preplace port port-id_ps2_ck_pin -pg 1 -lvl 4 -x 930 -y -10 -defaultsOSRD
+preplace port port-id_ps2_dat_pin -pg 1 -lvl 4 -x 930 -y 20 -defaultsOSRD
+preplace portBus vga_r -pg 1 -lvl 4 -x 930 -y -100 -defaultsOSRD
+preplace portBus vga_g -pg 1 -lvl 4 -x 930 -y -70 -defaultsOSRD
+preplace portBus vga_b -pg 1 -lvl 4 -x 930 -y -40 -defaultsOSRD
+preplace portBus led -pg 1 -lvl 4 -x 930 -y 50 -defaultsOSRD
+preplace inst mouse_vga_core_0 -pg 1 -lvl 3 -x 740 -y -20 -defaultsOSRD
+preplace inst clk_wiz_0 -pg 1 -lvl 2 -x 500 -y -290 -defaultsOSRD
+preplace inst proc_sys_reset_0 -pg 1 -lvl 1 -x 230 -y -20 -defaultsOSRD
+preplace netloc Net 1 3 1 900 -10n
+preplace netloc Net1 1 3 1 900 20n
+preplace netloc clk_wiz_0_clk_out1 1 0 3 50 80 400J 10 600
+preplace netloc clk_wiz_0_locked 1 0 3 60 -360 NJ -360 590
+preplace netloc mouse_vga_core_0_led 1 3 1 N 50
+preplace netloc mouse_vga_core_0_vga_b 1 3 1 890 -40n
+preplace netloc mouse_vga_core_0_vga_g 1 3 1 870 -70n
+preplace netloc mouse_vga_core_0_vga_hs 1 3 1 880 -90n
+preplace netloc mouse_vga_core_0_vga_r 1 3 1 860 -100n
+preplace netloc mouse_vga_core_0_vga_vs 1 3 1 850 -130n
+preplace netloc proc_sys_reset_0_peripheral_aresetn 1 1 2 NJ 20 610
+preplace netloc reset_1 1 0 2 40 -300 NJ
+preplace netloc sys_clock_1 1 0 2 NJ -280 NJ
+levelinfo -pg 1 -80 230 500 740 930
+pagesize -pg 1 -db -bbox -sgen -200 -440 1060 240
+"
+}
+{
+   "da_board_cnt":"3",
+   "da_clkrst_cnt":"2"
+}

@@ -1,0 +1,34 @@
+# Vivado generated & build artifacts
+.Xil/
+.wsdata/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+baitapkthp.srcs/utils_1/
+
+# Ignore generated BD files except top wrapper
+baitapkthp.gen/*
+!baitapkthp.gen/sources_1/
+baitapkthp.gen/sources_1/*
+!baitapkthp.gen/sources_1/bd/
+baitapkthp.gen/sources_1/bd/*
+!baitapkthp.gen/sources_1/bd/design_1/
+baitapkthp.gen/sources_1/bd/design_1/*
+!baitapkthp.gen/sources_1/bd/design_1/hdl/
+baitapkthp.gen/sources_1/bd/design_1/hdl/*
+!baitapkthp.gen/sources_1/bd/design_1/hdl/design_1_wrapper.vhd
+
+# Logs, journals, checkpoints, local scratch docs
+*.jou
+*.log
+*.str
+*.dcp
+*.bit
+*.ltx
+*.pb
+*.wdb
+*.docx
+*.tmp
+~$*
